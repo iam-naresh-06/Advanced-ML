@@ -1,4 +1,4 @@
-# Movie Review Sentiment Analysis
+# Text classification Analysis
 
 This project implements a sentiment analysis model for movie reviews using Support Vector Machines (LinearSVC) and Random Forest classifiers. It processes text data using TF-IDF vectorization and predicts whether a review is positive or negative.
 
